@@ -419,6 +419,7 @@ M.set = function()
 		hl('@punctuation.delimiter.python', { link = 'Keyword' })
 		hl('@punctuation.parameter.property.python', { fg = colors.orange_4 })
 		hl('@attribute.python', { link = '@variable.python' })
+    hl('@string.documentation.python', { fg = colors.dark_1 })
 end
 
 return M
