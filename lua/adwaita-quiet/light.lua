@@ -404,8 +404,8 @@ M.set = function()
 		hl('@function.builtin.skel', { link = '@variable.builtin' })
 		-- section:typst
 		hl('@punctuation.special.typst', { fg = colors.orange_5, bold = true })
-    hl('@markup.heading.1.typst', { bold = true })
-    hl('@markup.heading.2.typst', { bold = true })
+    hl('@markup.heading.1.typst', { link = '@module' })
+    hl('@markup.heading.2.typst', { link = '@module' })
 		-- section:ocamldoc ocamldoc_inline
     hl('@markup.heading.0.ocamldoc_inline', { link = 'Keyword' })
     hl('@markup.heading.1.ocamldoc_inline', { bold = true })
