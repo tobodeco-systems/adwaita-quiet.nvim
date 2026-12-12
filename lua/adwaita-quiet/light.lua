@@ -172,11 +172,14 @@ M.set = function()
     hl('@keyword.exception', { fg = colors.orange_5, bold = true })
     hl('@keyword.conditional', { fg = colors.orange_5, bold = true })
     hl('@keyword.repeat', { fg = colors.orange_5, bold = true })
+    hl('@keyword.directive', { fg = colors.orange_5, bold = true })
+    hl('@keyword.directive.define', { fg = colors.orange_5, bold = true })
     hl('@exception', { fg = colors.orange_4, bold = true })
     hl('@variable', { fg = colors.dark_3 })
     hl('@variable.builtin', { fg = colors.orange_4, bold = true })
     hl('@variable.parameter', { fg = colors.dark_3 })
     hl('@variable.other', { fg = colors.teal_5 })
+		hl('@variable.member', { fg = colors.dark_3 })
     hl('@type', { fg = colors.dark_3 })
     hl('@type.builtin', { fg = colors.teal_5, bold = true })
     hl('@type.qualifier', { fg = colors.teal_5 })
@@ -404,7 +407,6 @@ M.set = function()
 		hl('@function.builtin.skel', { link = '@variable.builtin' })
 		-- section:typst
 		hl('@punctuation.special.typst', { fg = colors.orange_5, bold = true })
-		hl('@variable.member.typst', { link = '@variable' })
     hl('@markup.heading.1.typst', { link = '@module' })
     hl('@markup.heading.2.typst', { link = '@module' })
 		-- section:ocamldoc ocamldoc_inline
@@ -427,7 +429,6 @@ M.set = function()
 		hl('@attribute.python', { link = '@variable.python' })
     hl('@string.documentation.python', { fg = colors.dark_1 })
 		-- section:nix
-		hl('@variable.member.nix', { link = '@variable' })
 end
 
 return M
