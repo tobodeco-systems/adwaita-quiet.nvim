@@ -336,7 +336,7 @@ M.set = function()
 		hl('@operator.ocaml', { fg = colors.black_3 })
     hl('@constructor.ocaml', { fg = colors.violet_4 })
     hl('@punctuation.parameter.property.ocaml', { fg = colors.orange_5 })
-		hl('@function.builtin.ocaml', { link = '@variable.builtin' })
+		-- hl('@function.builtin.ocaml', { link = '@variable.builtin' })
 		-- hl('@variable.parameter.ocaml', { link = 'Identifier' })
 		-- ocaml_interface, derived from ocaml
 		hl('@punctuation.special.ocaml_interface', { fg = colors.orange_5, bold = true })
