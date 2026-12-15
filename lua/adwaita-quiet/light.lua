@@ -327,6 +327,7 @@ M.set = function()
 		-- ocaml ml
 		hl('@punctuation.special.ocaml', { fg = colors.orange_5, bold = true })
 		hl('@punctuation.delimiter.ocaml', { fg = colors.orange_5, bold = true })
+		hl('@punctuation.delimiter1.ocaml', { fg = colors.orange_5, bold = false })
 		hl('@punctuation.bracket.ocaml', { fg = colors.orange_5, bold = true })
 		hl('@punctuation.other.ocaml', { fg = colors.orange_5, bold = false })
 		hl('@parameter.property.ocaml', { link = 'Identifier' })
