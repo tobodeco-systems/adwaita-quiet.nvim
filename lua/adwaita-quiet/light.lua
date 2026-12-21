@@ -409,6 +409,7 @@ M.set = function()
 		hl('@function.builtin.skel', { link = '@variable.builtin' })
 		-- section:typst
 		hl('@punctuation.special.typst', { fg = colors.orange_5, bold = true })
+    hl('@markup.link.typst', { underline = true })
     hl('@markup.heading.marker.typst', { link = '@module' })
     hl('@markup.heading.1.typst', { fg = colors.orange_5, bold = true })
     hl('@markup.heading.2.typst', { fg = colors.orange_5, bold = true })
