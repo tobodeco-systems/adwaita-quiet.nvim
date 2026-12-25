@@ -374,7 +374,6 @@ M.set = function()
 		hl('@constant.macro.fsharp', { bold = false })
     hl('@module.builtin.fsharp', { fg = colors.red_2, bold = true })
 		-- hl('@type.definition.fsharp', { fg = "#5A6996", bold = true })
-
 		-- haskell hs
 		hl('@operator.haskell', { fg = colors.orange_5, bold = true })
 		-- kotlin kt | arrow kotlin
