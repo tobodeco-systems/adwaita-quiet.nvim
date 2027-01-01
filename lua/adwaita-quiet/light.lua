@@ -365,7 +365,6 @@ M.set = function()
 		hl('@operator.reason', { fg = colors.black_3 })
     hl('@constructor.reason', { fg = colors.violet_4 })
     hl('@label.reason', { link = colors.black_3 })
-		hl('@function.builtin.reason', { link = '@variable.builtin' })
 		-- fsharp f#
 		-- hl('@operator.fsharp', { fg = colors.orange_5, bold = true })
 		hl('@punctuation.delimiter.fsharp', { fg = colors.orange_5, bold = true })
